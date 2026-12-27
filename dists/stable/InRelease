@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Sun, 27 Dec 2026 23:08:58 +0000
+Label: MirdaMail
+Origin: MirdaMail
+Suite: stable
+Valid-Until: Fri, 25 Jun 2027 23:08:58 +0000
+MD5Sum:
+ fa30b8d98e650057b7268cf88fc5a2a4             1587 main/binary-amd64/Packages
+ 3979fbcdaa962a4236e0ae198691918a             1009 main/binary-amd64/Packages.gz
+SHA1:
+ f2ff3923304984a1442883b14f120c9138cd07b1             1587 main/binary-amd64/Packages
+ b5d2bcdf5cccf4ea5fc0003f73f027a4fbd9d1af             1009 main/binary-amd64/Packages.gz
+SHA256:
+ 090daa2503c14f43555c2a5bc9d4f0c8fcc34075b7ae9c5fc11af2aa058a9e6e             1587 main/binary-amd64/Packages
+ 7ca15502fae28746ecf5b8f1b4a5862c7e1249d906776516ac4aa249ef335bc8             1009 main/binary-amd64/Packages.gz
+SHA512:
+ e3c8134b5d6335d49535911f3e0d5db9af877df2b5520e0384a8bfb07506a27f165132ff89576ca1ec7c0759c8618fca200ee47991a8a348ecbfca59118d7890             1587 main/binary-amd64/Packages
+ cca78d71d316bcb7e33274aa2fc68248aeb622f8bd53e241b1034fa0db2b9ac1b168007a2cff2c9c5612f2c9b9099ed211275e0a35f823eefc1a49ac996c1315             1009 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRj8INmRYj/ePaz5bdAWvJlCRC5/wUCazGaigAKCRBAWvJlCRC5
+/0/1AQC61qKCHg7I19tGOCGI3EpHyMibHDin107+hwPUPUFfCAD+KPOjm19vrN/8
+7vUoOwOGGSp7O4IJwiXjIxJLL13hrwM=
+=XX7/
+-----END PGP SIGNATURE-----

@@ -1,0 +1,28 @@
+Package: mirdamail
+Architecture: amd64
+Version: 0.3.165
+Priority: optional
+Section: mail
+Maintainer: Mira Tvrz <mdiskuze@users.noreply.github.com>
+Installed-Size: 55316
+Depends: python3 (>= 3.12), libpython3.12t64 | libpython3.14, python3-gi, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), gir1.2-webkit-6.0, gir1.2-gdkpixbuf-2.0, python3-dateutil, poppler-utils, libsecret-tools, bubblewrap, python3-pygments, python3-regex, openssl, ca-certificates, gpgv, pkexec
+Recommends: gnome-keyring, hunspell-cs, hunspell-en-us
+Filename: pool/mirdamail_0.3.165_amd64.deb
+Size: 17859810
+MD5sum: de62054c54c5db0600bda4d9d434b7f1
+SHA1: 2619198499ebe7e3a9463c7042d435642b8c000c
+SHA256: 0b45af1bfe89502a7c48a4f015dab24f882434a27311fac389bb483e1efac51a
+SHA512: 551aa720492add6feea1b24382bc1b1731bd70414fea8112560c5cf90d68a5d03571dcded5a3a7a9f7012b39d537533a6dafd9c32e15df609fca5757b049c53c
+Homepage: https://github.com/mdiskuze/mirdamail-apt
+Description: Mail and calendar for Microsoft 365 and IMAP accounts
+ MirdaMail keeps the mail of several accounts in one window, with the calendar,
+ contacts and a fast search. The mail stays on this computer. New versions are
+ offered by the application itself.
+ .
+ Pošta a kalendář pro účty Microsoft 365 a IMAP v jednom okně. Pošta zůstává
+ v tomto počítači a nové verze nabídne aplikace sama.
+ .
+ Build efb2685.
+Mirdamail-News-Cs: Aplikace sama řekne o nové verzi a nainstaluje ji. Opravené bezpečnostní nálezy z prosince.
+Mirdamail-News-En: The application announces a new version and installs it. Security findings from December are fixed.
+

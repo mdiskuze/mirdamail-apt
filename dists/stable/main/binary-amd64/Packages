@@ -26,3 +26,32 @@ Description: Mail and calendar for Microsoft 365 and IMAP accounts
 Mirdamail-News-Cs: Aplikace sama řekne o nové verzi a nainstaluje ji. Opravené bezpečnostní nálezy z prosince.
 Mirdamail-News-En: The application announces a new version and installs it. Security findings from December are fixed.
 
+Package: mirdamail
+Architecture: amd64
+Version: 0.3.176
+Priority: optional
+Section: mail
+Maintainer: Mira Tvrz <mdiskuze@users.noreply.github.com>
+Installed-Size: 63252
+Depends: python3 (>= 3.12), libpython3.12t64 | libpython3.14, python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), gir1.2-webkit-6.0, gir1.2-gdkpixbuf-2.0, python3-dateutil, poppler-utils, libsecret-tools, bubblewrap, python3-pygments, python3-regex, openssl, ca-certificates, xwayland, gpgv, pkexec
+Recommends: gnome-keyring, hunspell-cs, hunspell-en-us, libcanberra0t64 | libcanberra0, libcanberra-pulse
+Suggests: gir1.2-gtk4layershell-1.0, libgtk4-layer-shell0
+Filename: pool/mirdamail_0.3.176_amd64.deb
+Size: 20541700
+MD5sum: d6c6e1d0617e84381592a379950715fb
+SHA1: fa4f15bd074dad02f652479a7d3aa336ec2d78fd
+SHA256: 76d79c0f68664473417ed128c4aa25394e2d3bdfb36ada815a9f8027d5168e71
+SHA512: 39846c8c42f35e350724f07daccd00949d5aabc9abda87d00ac18f655820ee5b2ba35cbd6413e8b7e5ce7e8c22e89d502e94abe5e7195e05fc9a6f35ce82991d
+Homepage: https://github.com/mdiskuze/mirdamail-apt
+Description: Mail and calendar for Microsoft 365 and IMAP accounts
+ MirdaMail keeps the mail of several accounts in one window, with the calendar,
+ contacts and a fast search. The mail stays on this computer. New versions are
+ offered by the application itself.
+ .
+ Pošta a kalendář pro účty Microsoft 365 a IMAP v jednom okně. Pošta zůstává
+ v tomto počítači a nové verze nabídne aplikace sama.
+ .
+ Build 6d11350.
+Mirdamail-News-Cs: Poštu jde odeslat i tam, kde firma vypnula SMTP. Opravený pád po zavření nabídky pravého tlačítka v Ubuntu 24.04 a Mintu 22. Oznámení kreslí aplikace sama a vždy celá. Překlad a AI nad označeným textem, bohatší formátování, souvislosti schůzky z pošty, Teams, Jiry a Confluence. Firma může přidat své odkazy, skilly a motiv. Opravené drobné bezpečnostní nálezy.
+Mirdamail-News-En: Mail can be sent also where the company has switched off SMTP. Fixed a crash after closing the right-click menu on Ubuntu 24.04 and Mint 22. Notifications are drawn by the application itself and always whole. Translation and AI on selected text, richer formatting, meeting connections from mail, Teams, Jira and Confluence. A company can add its links, skills and theme. Minor security findings are fixed.
+

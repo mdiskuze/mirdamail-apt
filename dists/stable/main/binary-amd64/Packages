@@ -113,3 +113,33 @@ Description: Mail and calendar for Microsoft 365 and IMAP accounts
 Mirdamail-News-Cs: Nové okno Co je nového. Klik na oznámení schůzky otevře schůzku v novém okně. Jde nastavit velikost tlačítek. Podpis uvnitř firmy je nově plný, dokud si nevybereš jiný. Nahlásit problém pošle zprávu autorovi nebo na adresu z doplňku firmy.
 Mirdamail-News-En: A new window What's new. A click on the notification of a meeting opens the meeting in a new window. The size of the buttons can be set. Inside the company the full signature is used until you choose another. Report a problem sends to the author or to the address of the company add-on.
 
+Package: mirdamail
+Architecture: amd64
+Version: 0.3.192
+Priority: optional
+Section: mail
+Maintainer: Mira Tvrz <mdiskuze@users.noreply.github.com>
+Installed-Size: 67680
+Depends: python3 (>= 3.12), libpython3.12t64 | libpython3.14, python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), gir1.2-webkit-6.0, gir1.2-gdkpixbuf-2.0, python3-dateutil, poppler-utils, libsecret-tools, bubblewrap, python3-pygments, python3-regex, openssl, ca-certificates, xwayland, gpgv, pkexec
+Recommends: gnome-keyring, hunspell-cs, hunspell-en-us, hunspell-hu, libcanberra0t64 | libcanberra0, libcanberra-pulse
+Suggests: gir1.2-gtk4layershell-1.0, libgtk4-layer-shell0
+Filename: pool/mirdamail_0.3.192_amd64.deb
+Size: 23078856
+MD5sum: c86fed9fbede365a1fbf9539846a65e4
+SHA1: 9a2f6b3f14612f642b6363b1eb9b5862f9e7e4d4
+SHA256: e41b4514d25b5ec1b353ba132bdf9436396b4e5e87bd05c04cb059cf9613bc6c
+SHA512: 007fe7a1c0a0b1060c65f1633bf511669ec43a79759aa051d536ae05c54f510d819f09aeb91c338e8fc36745dd07ab10c708ef7f8c944e539563abeec6993c53
+Homepage: https://github.com/mdiskuze/mirdamail-apt
+Description: Mail and calendar for Microsoft 365 and IMAP accounts
+ MirdaMail keeps the mail of several accounts in one window, with the calendar,
+ contacts and a fast search. The mail stays on this computer. New versions are
+ offered by the application itself.
+ .
+ Pošta a kalendář pro účty Microsoft 365 a IMAP v jednom okně. Pošta zůstává
+ v tomto počítači a nové verze nabídne aplikace sama.
+ .
+ Build 89539d1.
+Mirdamail-News-Cs: Maďarština v celé aplikaci. Tipy vpravo dole, když se něco opakuje: pravidlo, odhlášení odběru, uložené hledání a další. Obrázek ze schránky se vloží přímo do zprávy. Výběr motivu v editoru už neshodí okno na Linux Mint. Uložená hledání mají vlastní složku a mažou se po potvrzení.
+Mirdamail-News-En: Hungarian throughout the application. Tips in the lower right corner when something repeats: a rule, unsubscribing, a saved search and more. A picture in the clipboard is pasted straight into a message. Choosing a theme in its editor no longer freezes the window on Linux Mint. Saved searches have a folder of their own and are deleted after you confirm.
+Mirdamail-News-Hu: Magyar nyelv az egész alkalmazásban. Tippek a jobb alsó sarokban, ha valami ismétlődik: szabály, leiratkozás, mentett keresés és egyebek. A vágólapon lévő kép közvetlenül beilleszthető az üzenetbe. Linux Mint alatt a téma kiválasztása már nem akasztja le az ablakot. A mentett keresések saját mappát kaptak, és csak megerősítés után törlődnek.
+

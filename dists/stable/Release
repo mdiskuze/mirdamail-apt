@@ -1,20 +1,20 @@
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Tue, 29 Dec 2026 07:26:12 +0000
+Date: Tue, 29 Dec 2026 09:39:20 +0000
 Label: MirdaMail
 Origin: MirdaMail
 Suite: stable
-Valid-Until: Sun, 27 Jun 2027 07:26:12 +0000
+Valid-Until: Sun, 27 Jun 2027 09:39:20 +0000
 MD5Sum:
- 32616e15d10f8ddeb1d180cdc9c706eb             6092 main/binary-amd64/Packages
- 236a04539e2ea4162e112fb1b0165c3b             2341 main/binary-amd64/Packages.gz
+ 3a7a5aa73caca076e1d7401e7fa047f6             8166 main/binary-amd64/Packages
+ 0529e2e15c4325889da3eb8dae321e85             2849 main/binary-amd64/Packages.gz
 SHA1:
- de406e9bc26bdf730ae828dcf7e721e9bdc5070f             6092 main/binary-amd64/Packages
- a494ad8d5b4033741a0a877ad1e3e939301db34f             2341 main/binary-amd64/Packages.gz
+ 35a45f7049cd24a20547c2555b3b173c31eb4ff7             8166 main/binary-amd64/Packages
+ af2d933dcee66c221b8dcb20e9674baa307cb68e             2849 main/binary-amd64/Packages.gz
 SHA256:
- 111feeb3a62dcb1a80f3a30914a5bff46d7d0af3ca7a44a96192f2a91efd73f5             6092 main/binary-amd64/Packages
- 4e2a28e64fd0692d39bc94a0a44fba6e958c5157278aa671597f3b8f2a5672bb             2341 main/binary-amd64/Packages.gz
+ 27f22cb628449696c18fdd5c2e6966c8d08920fd1f5df55a9914139dc228a9f6             8166 main/binary-amd64/Packages
+ e7a8dba2aa39cf21bf25726f35e8bb610517a1dcc0d022c67314f276341050ca             2849 main/binary-amd64/Packages.gz
 SHA512:
- d6e7dc19a80f0f6e1036d0550e054684feae7b6cedab1672069b066f67b338aebcf6cb839575563f729de90e4fda9de8d086ce700c1585a15b2c070c8ac9cb14             6092 main/binary-amd64/Packages
- 7ed8ae7ead99d999f5e1ce94cde47e1ed485f7c77f44795c52e3cb485ed1a0fd6d3816ddc18221aa56eb7066748dd862734d3dead6aee53a2448a668e045ce11             2341 main/binary-amd64/Packages.gz
+ 9daf9f65d569ba2372ccca791e425efdb9bf045f3f29d4a83e96af049b6ab06230546aeddec7c3051d275b102d8c79286c7f20d6e4969aef5ddc7123fad35219             8166 main/binary-amd64/Packages
+ 1f0b6499bab16a1a7bd216636199084c109b8df1792145c8e3397ee1f7fc62413f13ef53ed5d0ea0ee01065c46eb6e97d4faffa7faa1561d833369017b26b56c             2849 main/binary-amd64/Packages.gz

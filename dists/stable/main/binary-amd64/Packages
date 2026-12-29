@@ -55,3 +55,32 @@ Description: Mail and calendar for Microsoft 365 and IMAP accounts
 Mirdamail-News-Cs: Poštu jde odeslat i tam, kde firma vypnula SMTP. Opravený pád po zavření nabídky pravého tlačítka v Ubuntu 24.04 a Mintu 22. Oznámení kreslí aplikace sama a vždy celá. Překlad a AI nad označeným textem, bohatší formátování, souvislosti schůzky z pošty, Teams, Jiry a Confluence. Firma může přidat své odkazy, skilly a motiv. Opravené drobné bezpečnostní nálezy.
 Mirdamail-News-En: Mail can be sent also where the company has switched off SMTP. Fixed a crash after closing the right-click menu on Ubuntu 24.04 and Mint 22. Notifications are drawn by the application itself and always whole. Translation and AI on selected text, richer formatting, meeting connections from mail, Teams, Jira and Confluence. A company can add its links, skills and theme. Minor security findings are fixed.
 
+Package: mirdamail
+Architecture: amd64
+Version: 0.3.178
+Priority: optional
+Section: mail
+Maintainer: Mira Tvrz <mdiskuze@users.noreply.github.com>
+Installed-Size: 63564
+Depends: python3 (>= 3.12), libpython3.12t64 | libpython3.14, python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), gir1.2-webkit-6.0, gir1.2-gdkpixbuf-2.0, python3-dateutil, poppler-utils, libsecret-tools, bubblewrap, python3-pygments, python3-regex, openssl, ca-certificates, xwayland, gpgv, pkexec
+Recommends: gnome-keyring, hunspell-cs, hunspell-en-us, libcanberra0t64 | libcanberra0, libcanberra-pulse
+Suggests: gir1.2-gtk4layershell-1.0, libgtk4-layer-shell0
+Filename: pool/mirdamail_0.3.178_amd64.deb
+Size: 20633484
+MD5sum: 891176a07342a1c978a16cc2bfbef1e2
+SHA1: 87b98e736d4a489685ceaf11eeb3313ab368d4fc
+SHA256: 8277520e92344b9948c1d89675406f0ded407d7875050ed0fe77da1b61ff8048
+SHA512: 3d7b65a85e33151517cb4b41a791b7b62f4baee3ec0ff5584bda8bfc9be473621644737e0999a64eeabea69b7dcc038ddcb55f7d397c950763f792b98486481a
+Homepage: https://github.com/mdiskuze/mirdamail-apt
+Description: Mail and calendar for Microsoft 365 and IMAP accounts
+ MirdaMail keeps the mail of several accounts in one window, with the calendar,
+ contacts and a fast search. The mail stays on this computer. New versions are
+ offered by the application itself.
+ .
+ Pošta a kalendář pro účty Microsoft 365 a IMAP v jednom okně. Pošta zůstává
+ v tomto počítači a nové verze nabídne aplikace sama.
+ .
+ Build 290f7b3.
+Mirdamail-News-Cs: Oznámení mají šest vlastních zvuků na výběr, zvlášť pro poštu, připomínky a schůzky. AI může požádat o jednu skrytou přílohu: okno ukáže, který program žádá, o co a proč, a zprávu jde rovnou otevřít. Žádosti AI chodí po jedné, takže rychlé kliknutí nepovolí okno, které nikdo nečetl.
+Mirdamail-News-En: Notifications have six sounds of their own to choose from, separately for mail, reminders and meetings. AI can ask for one hidden attachment: the window shows which program asks, for what and why, and the message can be opened from it. Requests of AI come one at a time, so a quick click cannot allow a window nobody has read.
+

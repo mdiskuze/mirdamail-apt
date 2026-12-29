@@ -173,3 +173,33 @@ Mirdamail-News-Cs: Pravidla mají vlastní okno a jdou spustit na kterékoliv sl
 Mirdamail-News-En: Rules have a window of their own and run over any folder. A conversation can be muted and the mail of one sender tidied away. Large folders open faster and pictures in messages are there at once. The background of notifications can be partly see-through.
 Mirdamail-News-Hu: A szabályok saját ablakot kaptak, és bármelyik mappán futtathatók. A beszélgetés elnémítható, egy feladó levelei rendbe tehetők. A nagy mappák gyorsabban nyílnak meg, az üzenetek képei azonnal látszanak. Az értesítések háttere részben átlátszó lehet.
 
+Package: mirdamail
+Architecture: amd64
+Version: 0.3.210
+Priority: optional
+Section: mail
+Maintainer: Mira Tvrz <mdiskuze@users.noreply.github.com>
+Installed-Size: 69236
+Depends: python3 (>= 3.12), libpython3.12t64 | libpython3.14, python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), gir1.2-webkit-6.0, gir1.2-gdkpixbuf-2.0, python3-dateutil, poppler-utils, libsecret-tools, bubblewrap, python3-pygments, python3-regex, openssl, ca-certificates, xwayland, gpgv, pkexec
+Recommends: gnome-keyring, hunspell-cs, hunspell-en-us, hunspell-hu, libcanberra0t64 | libcanberra0, libcanberra-pulse
+Suggests: gir1.2-gtk4layershell-1.0, libgtk4-layer-shell0
+Filename: pool/mirdamail_0.3.210_amd64.deb
+Size: 23478446
+MD5sum: 2c87cf24b9752c74cfa7296cacf2b169
+SHA1: 372f897a3f3874117f6da8aec7420e1aac7b8c0f
+SHA256: 5e8b4200f8c58deb78438d939924d77b05178300b12d3d64d4235c070e85f438
+SHA512: 296ef2c2b1bb7a45dd8acb9627b1beec952e62abc4a78d93c52eaea9bdead493d176967e15eda4e9e891937c6633580331031aa4d3c2a0376076001ecd52f5a0
+Homepage: https://github.com/mdiskuze/mirdamail-apt
+Description: Mail and calendar for Microsoft 365 and IMAP accounts
+ MirdaMail keeps the mail of several accounts in one window, with the calendar,
+ contacts and a fast search. The mail stays on this computer. New versions are
+ offered by the application itself.
+ .
+ Pošta a kalendář pro účty Microsoft 365 a IMAP v jednom okně. Pošta zůstává
+ v tomto počítači a nové verze nabídne aplikace sama.
+ .
+ Build 6569f84.
+Mirdamail-News-Cs: Nápověda a prohlídka ve třech jazycích a v nové podobě. Po aktualizaci se ukážou novinky. Opravené odesílání přes Exchange a okno Ovládání pomocí AI.
+Mirdamail-News-En: Help and tour in three languages with a new look. The news show after an update. Fixes of sending over Exchange and of the control by AI window.
+Mirdamail-News-Hu: A súgó és a bemutató három nyelven, új külsővel. Frissítés után megjelennek az újdonságok. Javítások az Exchange-en keresztüli küldésben és az MI-vezérlés ablakában.
+

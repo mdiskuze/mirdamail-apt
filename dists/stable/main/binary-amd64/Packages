@@ -263,3 +263,33 @@ Mirdamail-News-Cs: Rychlá odpověď pod zprávou, připnuté zprávy a MirdaMai
 Mirdamail-News-En: A quick reply under the message, pinned messages and MirdaMail as the default mail program. The time of an event is picked on a clock face. Delete in the search field no longer deletes the selected message.
 Mirdamail-News-Hu: Gyors válasz az üzenet alatt, kitűzött üzenetek és a MirdaMail mint alapértelmezett levelező. Az esemény időpontja számlapon választható. A keresőmezőben a Delete már nem törli a kijelölt levelet.
 
+Package: mirdamail
+Architecture: amd64
+Version: 0.3.240
+Priority: optional
+Section: mail
+Maintainer: Mira Tvrz <mdiskuze@users.noreply.github.com>
+Installed-Size: 71264
+Depends: python3 (>= 3.12), libpython3.12t64 | libpython3.14, python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), gir1.2-webkit-6.0, gir1.2-gdkpixbuf-2.0, python3-dateutil, poppler-utils, libsecret-tools, bubblewrap, python3-pygments, python3-regex, openssl, ca-certificates, xwayland, gpgv, pkexec
+Recommends: gnome-keyring, hunspell-cs, hunspell-en-us, hunspell-hu, libcanberra0t64 | libcanberra0, libcanberra-pulse
+Suggests: gir1.2-gtk4layershell-1.0, libgtk4-layer-shell0
+Filename: pool/mirdamail_0.3.240_amd64.deb
+Size: 24046554
+MD5sum: 611f3b088a93f8c208f4aae081324c2e
+SHA1: 6125cca27b3a6191f63319ab85ef687ce55b3dde
+SHA256: f5efc65f4256d189c5f0b9333d1d68da05f8c2544d2fed4363c65f97d5e5acad
+SHA512: 977d1f89b3be9cda8deab6bf2fccfdbe5515e8e1d5acc21af13943954d6f4c228d1d6acfe1e3f3460e1dedc3918b5a4c1c53aab8b13b71c5c59a90659701a9dc
+Homepage: https://github.com/mdiskuze/mirdamail-apt
+Description: Mail and calendar for Microsoft 365 and IMAP accounts
+ MirdaMail keeps the mail of several accounts in one window, with the calendar,
+ contacts and a fast search. The mail stays on this computer. New versions are
+ offered by the application itself.
+ .
+ Pošta a kalendář pro účty Microsoft 365 a IMAP v jednom okně. Pošta zůstává
+ v tomto počítači a nové verze nabídne aplikace sama.
+ .
+ Build 817b5f6.
+Mirdamail-News-Cs: Kopie celé pošty ze serveru do souborů i s přílohami, v Nastavení. Telefony a další údaje u kontaktů. Novou složku jde založit přímo z pravidla.
+Mirdamail-News-En: A copy of all mail of the server in files with attachments, in Preferences. Phones and other details of contacts. A new folder can be made straight from a rule.
+Mirdamail-News-Hu: A szerver teljes levelezésének másolata fájlokba mellékletekkel, a Beállításokban. Telefonszámok és egyéb adatok a névjegyeknél. Új mappa közvetlenül a szabályból hozható létre.
+

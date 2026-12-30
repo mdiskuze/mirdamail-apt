@@ -203,3 +203,33 @@ Mirdamail-News-Cs: Nápověda a prohlídka ve třech jazycích a v nové podobě
 Mirdamail-News-En: Help and tour in three languages with a new look. The news show after an update. Fixes of sending over Exchange and of the control by AI window.
 Mirdamail-News-Hu: A súgó és a bemutató három nyelven, új külsővel. Frissítés után megjelennek az újdonságok. Javítások az Exchange-en keresztüli küldésben és az MI-vezérlés ablakában.
 
+Package: mirdamail
+Architecture: amd64
+Version: 0.3.215
+Priority: optional
+Section: mail
+Maintainer: Mira Tvrz <mdiskuze@users.noreply.github.com>
+Installed-Size: 69344
+Depends: python3 (>= 3.12), libpython3.12t64 | libpython3.14, python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), gir1.2-webkit-6.0, gir1.2-gdkpixbuf-2.0, python3-dateutil, poppler-utils, libsecret-tools, bubblewrap, python3-pygments, python3-regex, openssl, ca-certificates, xwayland, gpgv, pkexec
+Recommends: gnome-keyring, hunspell-cs, hunspell-en-us, hunspell-hu, libcanberra0t64 | libcanberra0, libcanberra-pulse
+Suggests: gir1.2-gtk4layershell-1.0, libgtk4-layer-shell0
+Filename: pool/mirdamail_0.3.215_amd64.deb
+Size: 23509956
+MD5sum: 66c73b633875787821d31c31ae3ffde7
+SHA1: cc1f7216e7cb7363f0396ae9c943e91240bd2053
+SHA256: 8ab57b277c23fd46fcec1937d49e686b2f6bb135eee90e6ec84cf6a0af07bbe1
+SHA512: 9607a3c51f9b3bf00baeb3927d4b78feca8ad5d364c97b97670b49d2901e5e0897fd9527e78ce0561dc440f7a1e5ef639d55d30519862b927a2b4c4537c9d247
+Homepage: https://github.com/mdiskuze/mirdamail-apt
+Description: Mail and calendar for Microsoft 365 and IMAP accounts
+ MirdaMail keeps the mail of several accounts in one window, with the calendar,
+ contacts and a fast search. The mail stays on this computer. New versions are
+ offered by the application itself.
+ .
+ Pošta a kalendář pro účty Microsoft 365 a IMAP v jednom okně. Pošta zůstává
+ v tomto počítači a nové verze nabídne aplikace sama.
+ .
+ Build ebf18ec.
+Mirdamail-News-Cs: Jiná AI umí zadat skrytou kopii a příjemce odpovědi a nabídnout text do otevřené zprávy. Do zprávy ho vložíš sám.
+Mirdamail-News-En: An AI outside can set a hidden copy and the recipients of a reply, and offer a text to an open message. You insert it yourself.
+Mirdamail-News-Hu: Egy külső MI megadhatja a titkos másolatot és a válasz címzettjeit, és szöveget kínálhat fel egy nyitott üzenethez. Beszúrni Ön szúrja be.
+

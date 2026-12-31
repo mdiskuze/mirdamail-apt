@@ -353,3 +353,33 @@ Mirdamail-News-Cs: Další opravy kopie pošty a kontaktů.
 Mirdamail-News-En: More fixes of the mail copy and of contacts.
 Mirdamail-News-Hu: A levélmásolat és a névjegyek további javításai.
 
+Package: mirdamail
+Architecture: amd64
+Version: 0.3.253
+Priority: optional
+Section: mail
+Maintainer: Mira Tvrz <mdiskuze@users.noreply.github.com>
+Installed-Size: 71532
+Depends: python3 (>= 3.12), libpython3.12t64 | libpython3.14, python3-gi, python3-gi-cairo, gir1.2-gtk-4.0, gir1.2-adw-1 (>= 1.5), gir1.2-webkit-6.0, gir1.2-gdkpixbuf-2.0, python3-dateutil, poppler-utils, libsecret-tools, bubblewrap, python3-pygments, python3-regex, openssl, ca-certificates, xwayland, gpgv, pkexec
+Recommends: gnome-keyring, hunspell-cs, hunspell-en-us, hunspell-hu, libcanberra0t64 | libcanberra0, libcanberra-pulse
+Suggests: gir1.2-gtk4layershell-1.0, libgtk4-layer-shell0
+Filename: pool/mirdamail_0.3.253_amd64.deb
+Size: 24118014
+MD5sum: f94e95a5f6b931b10c0699ea72a8c609
+SHA1: 13bfe3618c09aa6db7a98a7d2a3be41b5b038968
+SHA256: 376be4073810a531b5c1c6dcd4d48c0e4354976f74e470529c6b933abe226956
+SHA512: deeca87f9dd0b0fdaf26c23ecb7409e60c4a3011085495b5247468d2c5bbc4e1ab8107db38e38335bdf548b8971d1be822520bf6894139bc0ec839eba72f5f40
+Homepage: https://github.com/mdiskuze/mirdamail-apt
+Description: Mail and calendar for Microsoft 365 and IMAP accounts
+ MirdaMail keeps the mail of several accounts in one window, with the calendar,
+ contacts and a fast search. The mail stays on this computer. New versions are
+ offered by the application itself.
+ .
+ Pošta a kalendář pro účty Microsoft 365 a IMAP v jednom okně. Pošta zůstává
+ v tomto počítači a nové verze nabídne aplikace sama.
+ .
+ Build de887b8.
+Mirdamail-News-Cs: Shift+Delete smaže zprávy natrvalo.
+Mirdamail-News-En: Shift+Delete deletes messages permanently.
+Mirdamail-News-Hu: A Shift+Delete véglegesen törli az üzeneteket.
+
